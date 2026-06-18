@@ -29,7 +29,7 @@ backend/.env
 # Node modules
 node_modules/
 **/node_modules/
-
+dump/
 # Build outputs
 dist/
 build/
